@@ -209,6 +209,8 @@ Ensure Firebase configuration (`google-services.json`) and backend base URLs are
 
 Developed as a B.Sc. Graduation Project at the **Department of Information Technology, College of Computer Science & Information Technology, Hadhramout University** (June 2026) under the supervision of **Dr. Hassan A. Mogaibel**.
 
+### Team Members
+
 - **[Asma Mohammad Ali Shammakh](https://github.com/asxrm)**
 - **[Khulood Abdulrahman Mohammed Makarem](https://github.com/kholood980/)**
 - **[Reem Mohsen Omer Althibani](https://github.com/ReemMohsn)**
