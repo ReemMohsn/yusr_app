@@ -209,5 +209,9 @@ Ensure Firebase configuration (`google-services.json`) and backend base URLs are
 
 Developed as a B.Sc. Graduation Project at the **Department of Information Technology, College of Computer Science & Information Technology, Hadhramout University** (June 2026) under the supervision of **Dr. Hassan A. Mogaibel**.
 
-- **[Reem Mohsen](https://github.com/ReemMohsn)** — Flutter Mobile App Developer & System Analyst
-- **Team Members:** Asma Mohammad Ali Shammakh, Khulood Abdulrahman Mohammed Makarem, Shaikhah Sami Awad Masjedi, Mariam Abdulrahman Omar Al-Shair, and Manar Abdullah Mohammed Bawazeer.
+- **[Asma Mohammad Ali Shammakh](https://github.com/asxrm)**
+- **[Khulood Abdulrahman Mohammed Makarem](https://github.com/kholood980/)**
+- **[Reem Mohsen Omer Althibani](https://github.com/ReemMohsn)**
+- **[Shaikhah Sami Awadh Masjedi](https://github.com/ShaikhahMasjedi/)**
+- **[Manar Abdullah Mohammed Bawazeer](https://github.com/ManarAbdullah770)**
+- **[Mariam Abdulrahman Omar Al-Shaeer](https://github.com/MariamAbdulrahman/)**
